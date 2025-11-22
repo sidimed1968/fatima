@@ -1,0 +1,5 @@
+{
+  "name": "Gestion des Interventions du Fonds Communautaire",
+  "description": "Une application web pour gérer les interventions du fonds communautaire, y compris l'ajout, la modification, la suppression, l'importation, l'exportation et la génération de rapports sur les données d'intervention.",
+  "requestFramePermissions": []
+}
